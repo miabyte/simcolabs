@@ -259,7 +259,16 @@ export default function App() {
         t={t}
       />
 
-      <main className="mx-auto w-full max-w-5xl flex-1 px-3 py-3 sm:px-6 sm:py-6 lg:py-8">
+     <main className="mx-auto w-full max-w-5xl flex-1 px-3 py-3 sm:px-6 sm:py-6 lg:py-8">
+        <div className="mb-4 text-center sm:mb-6">
+          <h1 className="text-lg font-bold tracking-tight text-zinc-900 sm:text-2xl dark:text-white">
+            Sim Companies Building Level &amp; Cost Calculator
+          </h1>
+          <p className="mt-1 text-xs text-zinc-500 sm:text-sm dark:text-zinc-400">
+            Calculate required construction materials, Encyclopedia value, live market costs, and build times.
+          </p>
+        </div>
+
         {isLoading && (
           <div
             role="status"
