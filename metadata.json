@@ -1,0 +1,6 @@
+{
+  "name": "SimcoLabs",
+  "description": "Sim Companies building upgrade calculator for exact construction materials, Encyclopedia value, live Magnets realm market costs, and build time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

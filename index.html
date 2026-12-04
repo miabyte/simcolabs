@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SimcoLabs – Sim Companies Building Upgrade Calculator</title>
+    <meta
+      name="description"
+      content="Calculate Sim Companies building upgrade costs, exact construction materials, Encyclopedia value, Magnets realm market prices, and total construction time."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SimcoLabs" />
+    <meta property="og:url" content="https://simcolabs.netlify.app/" />
+    <meta property="og:title" content="SimcoLabs – Sim Companies Building Upgrade Calculator" />
+    <meta
+      property="og:description"
+      content="Calculate Sim Companies building upgrade costs, exact construction materials, Encyclopedia value, Magnets realm market prices, and total construction time."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SimcoLabs – Sim Companies Building Upgrade Calculator" />
+    <meta
+      name="twitter:description"
+      content="Calculate Sim Companies building upgrade costs, exact construction materials, Encyclopedia value, Magnets realm market prices, and total construction time."
+    />
+    <link rel="canonical" href="https://simcolabs.netlify.app/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.5.2/papaparse.min.js"></script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('simcolabs_theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "SimcoLabs",
+        "url": "https://simcolabs.netlify.app/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "All",
+        "description": "Building upgrade calculator for Sim Companies. Calculate construction materials, Encyclopedia reference value, Magnets realm market cost, and construction time across any level range.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How to calculate building upgrade costs and materials in Sim Companies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Select your building from the A–Z list, choose either Calculate from Level 1 or Calculate from a Specific Range (enter your current level and target level), and click Calculate to see exact required materials, Encyclopedia value, market cost, and build time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When were the estimated market prices last updated?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Estimated market costs are calculated dynamically from live low-average material market prices recorded in our Prices sheet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which realm is this data based on?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All market price estimates and building data are calculated based on the Magnets realm."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F4F4F5] text-zinc-900 dark:bg-[#27272A] dark:text-zinc-100 antialiased selection:bg-[#1aa179]/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
