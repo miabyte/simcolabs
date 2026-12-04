@@ -1,1 +1,2 @@
-SimcoLabs - A Building cost calculator for Sim Companies game.
+SimcoLabs - A building cost calculator for Sim Companies game.
+Free to use tool.
